@@ -1,0 +1,20 @@
+PACOTE DE DIAGRAMAS — SISTEMA DE GESTÃO DE BIBLIOTECA UNIVERSITÁRIA
+
+Conteúdo:
+01_diagrama_de_classes.png
+02_sequencia_emprestimo.png
+03_sequencia_devolucao.png
+04_sequencia_reserva.png
+05_sequencia_cadastro_acervo.png
+06_comunicacao_emprestimo.png
+07_comunicacao_devolucao.png
+08_comunicacao_reserva.png
+09_comunicacao_cadastro_acervo.png
+
+Observação:
+Os diagramas foram redesenhados em versão limpa para uso no relatório.
+Os diagramas de sequência e comunicação foram organizados com base nas imagens
+enviadas na conversa. O diagrama de classes foi consolidado com base no modelo
+apresentado e nas adaptações identificadas na implementação Java, incluindo a
+classe Biblioteca. Revise os nomes e as mensagens conforme a versão final
+exigida pelo professor antes da entrega.
